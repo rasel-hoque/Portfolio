@@ -1,0 +1,457 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    box-sizing: border-box;
+}
+h1{
+    font-size: 2.5rem;
+    color: white;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+p{
+    text-align: center;
+    align-items: center;
+}
+.hr-dotted{
+    width: 50%;
+    margin: 0 auto;
+    border: 5px dotted black;
+    border-top: none;
+}
+.hr-solid{
+    border: 2px solid gray;
+    width: 70%;
+    margin: 15px auto;
+}
+/*
+header{
+    background-color: rgb(5, 164, 164);
+    text-transform: uppercase;
+    padding: 10px;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.container .logo-image img{
+    padding: 10px 5px;
+}
+.container .header-name{
+    padding: 15px;
+}
+.container .header-navbar a{
+    display: block;
+    padding: 15px 5px;
+    background-color: antiquewhite;
+    margin: 12px;
+    font-size:  1.5rem;
+    border-radius: 20px;
+}
+.container .header-navbar a:hover{
+    background-color: gray;
+    color: white;
+}
+ header part styles end here */
+header{
+    background-color: rgb(18, 81, 217);
+    text-transform: uppercase;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.headline h1{
+    color: antiquewhite;
+    zoom: 120%;
+    padding: 15px 5px;
+}
+.menu-bar a{
+    background-color: #692828;
+    display: block;
+    padding: 20px 1px;
+    margin: 5px;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: ease-in 0.2s;
+    font-weight: bolder;
+}
+.menu-bar a:hover{
+    background-color: #fff;
+    color: black;
+    font-size: 1.1rem;
+}
+/* header section styles ends here */
+
+/* profile section styles starts here */
+.profile{
+    padding: 130px 10px;
+    text-align: center;
+    position: relative;
+}
+.top-weather-icon{
+    position: absolute;
+    right: 60px;
+    top: 15px;
+    transition: ease-in 0.8s;
+}
+.top-weather-icon:hover{
+    transform: rotate(360deg);
+}
+.profile-desc h2{
+    font-family: 'satisfy', cursive;
+    font-weight: bolder;
+    font-size: 2rem;
+}
+.profile-desc p{
+    color: rgb(186, 122, 38);
+    text-align: center;
+    margin: 20px auto 40px auto;
+}
+.bottom-weather-icon{
+    position: absolute;
+    left: 60px;
+    bottom: 0;
+    transition: ease-in 0.8s;
+}
+.bottom-weather-icon:hover{
+    transform: rotate(360deg);
+}
+/* profile section styles ends here */
+
+/* about me section styles starts here */
+.about-me{
+    background-color: #179ad2;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+.about-me h3{
+    text-transform: uppercase;
+    padding: 15px 5px;
+    font-size: 3rem;
+}
+.about-me-img{
+    padding: 15px 10px;
+}
+.about-me-img img{
+    width: 160px;
+    height: 120px;
+    border: 5px solid white;
+    border-radius: 50%;
+}
+.about-me-desc h4{
+    color: wheat;
+    font-weight: bolder;
+    font-size: 1.3rem;
+    width: 80%;
+    margin: 0 auto;
+    text-align: justify;
+    padding: 5px;
+}
+.about-me-desc p{
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+.about-me-desc p a{
+    color: rgb(115, 23, 219);
+    transition: ease-in 0.3s;
+}
+.about-me-desc p a:hover{
+    color: white;
+    text-decoration: underline;
+    transform: scale(1.2);
+}
+.about-me-desc p .btn{
+    background-color: aqua;
+    height: 40px;
+    width: 120px;
+    font-weight: 100;
+    font-size: 1.1rem;
+    border-radius: 10px;
+    transition: ease-in 0.4s;
+}
+.about-me-desc p .btn:hover{
+    background-color: crimson;
+    color: white;
+}
+/* about me section styles ends here */
+
+/* work experience sention styles starts here */
+.work-experience{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+.work{
+    background-color: gray;
+}
+.card-icon{
+    padding: 20px 10px;
+}
+.card-icon img{
+    border: 5px solid white;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    padding: 10px;
+}
+.head h2{
+    background-color: rgb(238, 109, 23);
+    width: 80%;
+    margin: 10px auto;
+    padding: 8px;
+    opacity: 1;
+    color: white;
+    font-size: 2rem;
+    border-radius: 10px;
+}
+.desc{
+    padding: 10px 5px;
+}
+.desc li{
+    text-align: justify;
+    padding: 15px 60px;
+    color: rgb(163, 240, 173);
+}
+.progress-bar{
+    background-color: gray;
+    padding: 10px;
+}
+.progress-bar .card{
+    padding: 15px 5px;
+}
+.progress-bar .card img{
+    border: 5px solid white;
+    width: 90px;
+    height: 80px;
+    border-radius: 50%;
+    padding: 10px;
+}
+.progress-bar li{
+    list-style: none;
+    padding: 20px 5px;
+    text-transform: uppercase;
+    font-weight: bolder;
+    font-size: 1.3rem;
+    text-align: center;
+    position: relative;
+}
+.progress-bar li::before{
+    content: '';
+    position: absolute;
+    top: calc(70% + 5px);
+    left: 0;
+    width: 90%;
+    height: 20px;
+    background-color: crimson;
+    border-radius: 15px;
+    opacity: 0.3;
+}
+.progress-bar li::after{
+    content: '';
+    position: absolute;
+    top: calc(70% + 5px);
+    left: 0;
+    width: 0%;
+    height: 20px;
+    background-color: pink;
+    border-radius: 15px;
+    animation-delay: 0.5s;
+    animation-duration: 4s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+.progress-bar ul .html::after{
+    content: '';
+    animation-name: html;
+}
+.progress-bar ul .css::after{
+    content: '';
+    animation-name: css;
+}
+.progress-bar ul .js::after{
+    content: '';
+    animation-name: js;
+}
+.progress-bar ul .bt::after{
+    content: '';
+    animation-name: bt;
+}
+.progress-bar ul .jq::after{
+    content: '';
+    animation-name: jq;
+}
+.progress-bar ul .nd::after{
+    content: '';
+    animation-name: nd;
+}
+
+@keyframes html{
+    from{
+        width: 0%;
+    }
+    to{
+        width: 90%;
+    }
+}
+@keyframes css{
+    from{
+        width: 0%;
+    }
+    to{
+        width: 85%;
+    }
+}
+@keyframes js{
+    from{
+        width: 0%;
+    }
+    to{
+        width: 50%;
+    }
+}
+@keyframes bt{
+    from{
+        width: 0%;
+    }
+    to{
+        width: 100%;
+    }
+}
+@keyframes jq{
+    from{
+        width: 0%;
+    }
+    to{
+        width: 60%;
+    }
+}
+@keyframes nd{
+    from{
+        width: 0%;
+    }
+    to{
+        width: 40%;
+    }
+}
+/* work experience sention styles ends here */
+
+/* contact me section styles starts here */
+.contact{
+    background-color: #22cc6f;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+/* achievement starts */
+.contact .achievement h1{
+    text-transform: uppercase;
+    padding: 25px 5px;
+    text-align: center;
+}
+.achievement-desc p{
+    padding: 15px 15px;
+    text-align: justify;
+    font-size: 1.1rem;
+}
+/* achievement ends */
+
+/* contact form starts */
+.contact-form{
+    padding: 25px 20px;
+    text-align: center;
+}
+.contact-form h1{
+    text-align: center;
+    text-transform: uppercase;
+    padding: 5px;
+}
+.contact-me-form{
+    padding: 15px 20px;
+    text-align: center;
+}
+.contact-me-form .input-text{
+    padding: 9px 85px;
+    font-size: 1.1rem;
+    text-align:  center;
+    border-radius: 10px;
+}
+.contact-me-form .textarea{
+    text-align: center;
+    border-radius: 10px;
+}
+.contact-me-form .button{
+    width: 120px;
+    height: 50px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+
+    transition: ease-in 0.2s;
+}
+.contact-me-form .button:hover{
+    background-color: crimson;
+    color: white;
+}
+/* contact form ends */
+
+/* contact icon starts */
+.contact .contact-icon{
+    padding: 15px;
+}
+.contact-icon h1{
+    text-transform: uppercase;
+    text-align: center;
+    padding: 15px 5px;
+}
+.icon{
+    padding: 20px 10px;
+    text-align: center;
+}
+.icon i{
+    padding: 15px 12px;
+    font-size: 1.3rem;
+    background-color: #fff;
+    color: crimson;
+    border-radius: 50%;
+    transition: ease-in 0.2s;
+}
+.icon i:hover{
+    background-color: pink;
+    transform: scale(1.1);
+}
+/* contact icon ends */
+/* contact me section styles ends here */
+
+/* footer section starts here */
+footer{
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 15px 20px;
+}
+footer .menu-bar{
+    padding: 10px;
+}
+footer .menu-bar li{
+    list-style: none;
+    text-transform: uppercase;
+    padding: 5px;
+}
+footer .menu-bar li:hover{
+    background-color: crimson;
+    border-radius: 15px;
+    text-decoration: underline;
+    color: #179ad2;
+}
+
+/* footer section ends here */
